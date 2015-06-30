@@ -1,6 +1,6 @@
 Welcome to the diNo wiki!
 
-zwingend notwendige Funktionalität:
+# notwendige Funktionalität:
 * Stammdaten aus WinSV + Unterrichtsverteilung einlesen
 * Schüler den Kursen zuordnen
 * Excel-Dateien für alle Kurse erzeugen (Schulaufgabenwertung bestimmen!)
