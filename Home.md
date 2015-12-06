@@ -11,9 +11,9 @@ Welcome to the diNo wiki!
 
 ![Haken](https://upload.wikimedia.org/wikipedia/commons/e/e6/Checkbox_1_disabled.svg) Anzeige einzelner Schüler (Notenbogen)
 
-* Druck des Notenbogens
+* [Haken](https://upload.wikimedia.org/wikipedia/commons/9/94/Check_green.png) Druck des Notenbogens
 * Eintragen fPA, Seminarfach, Zeugnisbemerkungen
-* Stammdaten anzeigen und ändern
+* [Haken](https://upload.wikimedia.org/wikipedia/commons/9/94/Check_green.png) Stammdaten anzeigen und ändern
  - Adresswechsel
  - Klassenwechsel mit Eintrag in neue Kurse (mit / ohne Mitnahme der Noten)?
  - Legasthenievermerk setzen
@@ -21,7 +21,7 @@ Welcome to the diNo wiki!
  - Konfessionswechsel (evtl. manuell in DB?)
 * Sicherung eines definierten Standes, z. B. Probezeit, Halbjahr, 1.Pa usw.
 
-* Notenprüfungen durchführen
+* [Haken](https://upload.wikimedia.org/wikipedia/commons/9/94/Check_green.png) Notenprüfungen durchführen
 
  ![Haken](https://upload.wikimedia.org/wikipedia/commons/e/e6/Checkbox_1_disabled.svg) Anzahl Noten (offen: wie viele Noten braucht man denn?)
 
